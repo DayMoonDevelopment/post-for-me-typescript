@@ -1,5 +1,7 @@
 # Post For Me TypeScript MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-daymoondevelopment-post-for-me-typescript-909351d4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-daymoondevelopment-post-for-me-typescript-909351d4)
+
 It is generated with [Stainless](https://www.stainless.com/).
 
 ## Installation
